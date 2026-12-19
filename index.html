@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111"><meta name="description" content="EKPS BUSINESS CONNECT — Trouvez des services, développez votre activité et saisissez des opportunités.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>EKPS BUSINESS CONNECT</title>
+<style>
+:root{--yellow:#f5c400;--black:#111;--paper:#f6f6f3;--muted:#737373;--line:#e7e5df}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--paper);color:#171717}button,input,select,textarea{font:inherit}button{cursor:pointer}
+header{background:#111;color:white;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between;gap:14px;position:sticky;top:0;z-index:4}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px}.mark{width:42px;height:42px;border-radius:12px;background:var(--yellow);color:#111;display:grid;place-items:center;font-weight:1000;font-size:19px}
+.brand small{display:block;color:#c9c9c9;font-size:10px;font-weight:600;letter-spacing:1.4px}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav button{border:0;background:transparent;color:#eee;padding:10px 12px;border-radius:10px}nav button.active,nav button:hover{background:#2b2b2b;color:var(--yellow)}
+.wrap{max-width:1120px;margin:auto;padding:24px 18px 60px}.hero{background:linear-gradient(115deg,#111 0%,#222 68%,#3a3000 100%);color:white;border-radius:24px;padding:34px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center;overflow:hidden}
+.eyebrow{color:var(--yellow);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:11px}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.02;margin:12px 0}.hero p{color:#ddd;max-width:560px;line-height:1.6}.hero-art{background:var(--yellow);color:#111;border-radius:22px;padding:24px;transform:rotate(2deg);box-shadow:0 20px 60px #0005}.hero-art strong{font-size:32px;display:block}.hero-art span{font-size:13px}
+.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:800;background:var(--yellow);color:#111}.btn.dark{background:#111;color:white}.btn.ghost{background:#fff;border:1px solid var(--line)}.btn.small{padding:8px 11px;font-size:12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 14px}.section-head h2{margin:0;font-size:22px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 5px 20px #00000008}.card h3{margin:8px 0}.card p{color:#666;font-size:13px;line-height:1.5}.ico{width:42px;height:42px;border-radius:13px;background:#fff4bd;display:grid;place-items:center;font-size:21px}
+.pill{display:inline-block;background:#fff3b0;border-radius:99px;padding:5px 9px;font-size:11px;font-weight:800}.muted{color:var(--muted)}.listing{display:flex;justify-content:space-between;gap:12px;align-items:start}.listing+.listing{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.panel{display:none}.panel.active{display:block}.form{display:grid;gap:12px;max-width:680px}.form label{font-size:13px;font-weight:800}.form input,.form select,.form textarea{width:100%;margin-top:6px;padding:12px;border:1px solid #ddd;border-radius:11px;background:white}.form textarea{min-height:100px;resize:vertical}.notice{padding:12px 14px;background:#fff7d1;border:1px solid #f0dc77;border-radius:12px;font-size:13px;line-height:1.5}
+footer{background:#111;color:#ddd;padding:25px 5vw;text-align:center;font-size:12px}footer b{color:var(--yellow)}
+.search{display:flex;gap:8px;margin:16px 0}.search input{flex:1;min-width:0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.stat{font-size:26px;font-weight:900}.empty{padding:28px;text-align:center;color:#777}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{width:100%;overflow:auto;flex-wrap:nowrap}nav button{white-space:nowrap}.hero{grid-template-columns:1fr;padding:25px}.hero-art{max-width:340px}.grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{padding:16px 13px 42px}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="mark">EK</div><div>EKPS BUSINESS CONNECT<small>UNE CONNEXION · DES OPPORTUNITÉS</small></div></div>
+ <nav id="nav">
+  <button class="active" data-page="home">Accueil</button><button data-page="market">Marketplace</button><button data-page="directory">Annuaire</button><button data-page="jobs">Opportunités</button><button data-page="publish">Publier</button><button data-page="account">Mon espace</button>
+ </nav>
+</header>
+<main class="wrap">
+<section class="panel active" id="home">
+ <div class="hero"><div><div class="eyebrow">La plateforme de vos ambitions</div><h1>Connectez-vous.<br>Développez-vous.</h1><p>Découvrez des prestataires, trouvez des clients, publiez vos offres et faites grandir votre activité avec EKPS BUSINESS CONNECT.</p><div class="actions"><button class="btn" data-go="market">Explorer les services</button><button class="btn ghost" data-go="publish">Publier une annonce</button></div></div><div class="hero-art"><span>VOTRE BUSINESS, EN MOUVEMENT</span><strong>EKPS<br>CONNECT</strong><p>Services · Entreprises · Emploi · Opportunités</p></div></div>
+ <div class="section-head"><div><h2>Un espace pour chaque besoin</h2><p>Une plateforme ouverte aux particuliers et aux professionnels.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="ico">🛍️</div><h3>Marketplace</h3><p>Proposez ou trouvez des produits et des prestations.</p><button class="btn small" data-go="market">Découvrir</button></article>
+  <article class="card"><div class="ico">🏢</div><h3>Annuaire professionnel</h3><p>Présentez votre entreprise et trouvez des partenaires.</p><button class="btn small" data-go="directory">Voir l'annuaire</button></article>
+  <article class="card"><div class="ico">🤝</div><h3>Emploi & opportunités</h3><p>Consultez les offres et développez votre réseau.</p><button class="btn small" data-go="jobs">Voir les annonces</button></article>
+ </div>
+ <div class="section-head"><div><h2>La plateforme en chiffres</h2><p>Les données de démonstration enregistrées sur cet appareil.</p></div></div>
+ <div class="grid"><div class="card"><div class="stat" id="countAds">0</div><div class="muted">Annonces publiées</div></div><div class="card"><div class="stat" id="countPros">0</div><div class="muted">Profils professionnels</div></div><div class="card"><div class="stat">24/7</div><div class="muted">Accès à la plateforme</div></div></div>
+</section>
+<section class="panel" id="market"><div class="section-head"><div><h2>Marketplace</h2><p>Produits et prestations proposés par la communauté.</p></div><button class="btn small" data-go="publish">+ Publier</button></div><div class="search"><input id="marketSearch" placeholder="Rechercher un service ou produit…"></div><div id="marketList" class="grid"></div></section>
+<section class="panel" id="directory"><div class="section-head"><div><h2>Annuaire professionnel</h2><p>Découvrez les activités déclarées par les utilisateurs.</p></div><button class="btn small" data-go="publish">Ajouter mon profil</button></div><div class="search"><input id="dirSearch" placeholder="Nom, métier, ville…"></div><div id="directoryList" class="grid"></div></section>
+<section class="panel" id="jobs"><div class="section-head"><div><h2>Emploi & opportunités</h2><p>Offres d'emploi, partenariats et demandes de services.</p></div><button class="btn small" data-go="publish">Déposer une offre</button></div><div id="jobsList" class="grid"></div></section>
+<section class="panel" id="publish"><div class="section-head"><div><h2>Publier sur EKPS CONNECT</h2><p>Déposez une annonce ou présentez votre activité.</p></div></div>
+ <div class="notice">Version prototype : les publications sont enregistrées localement sur cet appareil. Elles ne sont pas encore visibles par les autres utilisateurs. La mise en ligne publique nécessitera un serveur et une base de données.</div>
+ <form class="form" id="postForm">
+  <label>Type de publication<select name="type" required><option value="service">Produit / prestation</option><option value="professional">Profil professionnel</option><option value="job">Emploi / opportunité</option></select></label>
+  <label>Titre<input name="title" required maxlength="80" placeholder="Ex. Réparation informatique"></label>
+  <label>Nom / entreprise<input name="owner" required placeholder="Votre nom ou entreprise"></label>
+  <label>Ville / commune<input name="city" required placeholder="Ex. Abidjan, Abobo"></label>
+  <label>Prix (FCFA, facultatif)<input name="price" type="number" min="0" placeholder="Ex. 15000"></label>
+  <label>Téléphone / WhatsApp<input name="phone" required placeholder="+225 …"></label>
+  <label>Description<textarea name="description" required maxlength="600" placeholder="Décrivez clairement votre offre…"></textarea></label>
+  <button class="btn" type="submit">Enregistrer la publication</button>
+ </form>
+ <p id="formMsg" class="muted"></p>
+</section>
+<section class="panel" id="account"><div class="section-head"><div><h2>Mon espace</h2><p>Suivez les publications enregistrées sur cet appareil.</p></div></div><div class="grid"><div class="card"><div class="stat" id="myAds">0</div><p>Mes publications locales (démo)</p></div><div class="card"><div class="stat" id="authState">Hors ligne</div><p>État de connexion</p></div><div class="card"><div class="stat">EKPS</div><p>Entreprise exploitante</p></div></div>
+ <div class="card" style="margin-top:14px"><h3>Connexion à votre compte</h3><p id="authMessage" class="muted">Connectez-vous ou créez votre compte. L'authentification est gérée par Supabase.</p><form class="form" id="authForm"><label>Adresse e-mail<input name="email" type="email" autocomplete="email" required placeholder="vous@exemple.com"></label><label>Mot de passe<input name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="8 caractères minimum"></label><div class="actions"><button class="btn" type="submit" id="loginBtn">Se connecter</button><button class="btn ghost" type="button" id="signupBtn">Créer un compte</button><button class="btn ghost" type="button" id="resetBtn">Mot de passe oublié</button><button class="btn dark" type="button" id="logoutBtn" hidden>Se déconnecter</button></div></form><p id="profileRole" class="muted"></p></div>
+ <div class="card" style="margin-top:14px"><h3>Modèle économique envisagé</h3><p>Publication gratuite de base, options de visibilité payantes, abonnements professionnels et commissions de mise en relation lorsque la prestation est réellement réalisée. Les paiements ne sont pas activés dans cette version.</p></div><div class="notice" style="margin-top:14px">Ne publiez pas de pièces d'identité, RCCM, DFE, mots de passe ou informations bancaires dans les annonces publiques. Une vérification documentaire sécurisée sera ajoutée côté serveur.</div></section>
+</main>
+<footer><b>EK POINT SERVICES (EKPS)</b> · EKPS BUSINESS CONNECT<br>Prototype de démonstration — Abidjan, Côte d'Ivoire</footer>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const SUPABASE_URL='https://wqnexjemgfyulfurryjo.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_cljJ6yWCncoeoyEH4GGSyw_sWPD4Jj3';
+const supabase=createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+const KEY='ekps_business_connect_posts_v1';
+const samples=[
+ {type:'service',title:'Conception de visuels publicitaires',owner:'Studio créatif',city:'Abidjan',price:'À partir de 5 000',phone:'Contact via la plateforme',description:'Création de visuels pour entreprises, commerces et réseaux sociaux.'},
+ {type:'professional',title:'EK POINT SERVICES',owner:'EKPS',city:'Abobo, Abidjan',price:'',phone:'Contact EKPS',description:'Prestations de services, solutions numériques et accompagnement commercial.'},
+ {type:'job',title:'Recherche de partenaires commerciaux',owner:'Réseau professionnel',city:'Abidjan',price:'Commission à convenir',phone:'Contact via la plateforme',description:'Développons des partenariats transparents entre professionnels.'}
+];
+function getPosts(){try{return JSON.parse(localStorage.getItem(KEY))||samples}catch(e){return samples}}
+function savePosts(p){localStorage.setItem(KEY,JSON.stringify(p))}
+function page(id){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));render();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>page(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>page(b.dataset.go)));
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function card(p){let icon=p.type==='job'?'🤝':p.type==='professional'?'🏢':'🛍️';let phone=String(p.phone||'').replace(/\D/g,'');let contact=phone?`https://wa.me/${phone}`:'#';return `<article class="card"><div class="listing"><div class="ico">${icon}</div><span class="pill">${p.type==='job'?'Opportunité':p.type==='professional'?'Professionnel':'Service / produit'}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><p><b>${esc(p.owner)}</b> · ${esc(p.city)}</p><div class="listing"><strong>${esc(p.price||'Prix à convenir')}</strong><a class="btn small" href="${contact}" target="_blank" rel="noopener">Contacter</a></div></article>`}
+function render(){let p=getPosts();let m=p.filter(x=>x.type==='service'),d=p.filter(x=>x.type==='professional'),j=p.filter(x=>x.type==='job');document.getElementById('marketList').innerHTML=m.length?m.map(card).join(''):'<div class="empty">Aucune annonce pour le moment.</div>';document.getElementById('directoryList').innerHTML=d.length?d.map(card).join(''):'<div class="empty">Aucun profil pour le moment.</div>';document.getElementById('jobsList').innerHTML=j.length?j.map(card).join(''):'<div class="empty">Aucune opportunité pour le moment.</div>';document.getElementById('countAds').textContent=p.length;document.getElementById('countPros').textContent=d.length;document.getElementById('myAds').textContent=p.length}
+const authForm=document.getElementById('authForm'), authMessage=document.getElementById('authMessage');
+function say(msg,isError=false){authMessage.textContent=msg;authMessage.style.color=isError?'#b42318':'#267044'}
+async function showSession(session){const state=document.getElementById('authState'), logout=document.getElementById('logoutBtn'), login=document.getElementById('loginBtn'), signup=document.getElementById('signupBtn');if(!session){state.textContent='Déconnecté';logout.hidden=true;login.hidden=false;signup.hidden=false;document.getElementById('profileRole').textContent='';return}state.textContent='Connecté';logout.hidden=false;login.hidden=true;signup.hidden=true;document.getElementById('profileRole').textContent='Compte : '+session.user.email+' — vérification du rôle…';try{const {data,error}=await supabase.from('profiles').select('role').eq('id',session.user.id).maybeSingle();if(error) throw error;const role=data?.role||'user';document.getElementById('profileRole').textContent='Compte : '+session.user.email+' · Rôle : '+role+(role==='super_admin'?' — Super Administrateur':'');}catch(e){document.getElementById('profileRole').textContent='Compte connecté. Rôle non vérifié (vérifier les règles RLS de profiles).';}}
+authForm.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(authForm),email=String(f.get('email')).trim(),password=String(f.get('password'));say('Connexion en cours…');const {data,error}=await supabase.auth.signInWithPassword({email,password});if(error){say(error.message,true);return}say('Connexion réussie.');await showSession(data.session)});
+document.getElementById('signupBtn').addEventListener('click',async()=>{const f=new FormData(authForm),email=String(f.get('email')).trim(),password=String(f.get('password'));if(!email||password.length<8){say('Saisissez un e-mail valide et un mot de passe de 8 caractères minimum.',true);return}say('Création du compte…');const {data,error}=await supabase.auth.signUp({email,password});if(error){say(error.message,true);return}say(data.session?'Compte créé et connecté.':'Compte créé. Vérifiez votre boîte e-mail pour confirmer votre adresse.');await showSession(data.session)});
+document.getElementById('resetBtn').addEventListener('click',async()=>{const email=String(new FormData(authForm).get('email')||'').trim();if(!email){say('Saisissez d’abord votre adresse e-mail.',true);return}const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});say(error?error.message:'Si cette adresse correspond à un compte, un lien de réinitialisation sera envoyé.',!!error)});
+document.getElementById('logoutBtn').addEventListener('click',async()=>{const {error}=await supabase.auth.signOut();say(error?error.message:'Vous êtes déconnecté.',!!error);if(!error)await showSession(null)});
+document.getElementById('postForm').addEventListener('submit',e=>{e.preventDefault();let f=new FormData(e.target),p=Object.fromEntries(f.entries());let all=getPosts();all.unshift(p);savePosts(all);e.target.reset();document.getElementById('formMsg').textContent='Publication enregistrée localement sur cet appareil (mode démonstration, pas encore partagée).';page(p.type==='job'?'jobs':p.type==='professional'?'directory':'market')});
+document.getElementById('marketSearch').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.getElementById('marketList').innerHTML=getPosts().filter(p=>p.type==='service'&&(p.title+' '+p.description+' '+p.city).toLowerCase().includes(q)).map(card).join('')||'<div class="empty">Aucun résultat.</div>'});
+document.getElementById('dirSearch').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.getElementById('directoryList').innerHTML=getPosts().filter(p=>p.type==='professional'&&(p.title+' '+p.owner+' '+p.city).toLowerCase().includes(q)).map(card).join('')||'<div class="empty">Aucun résultat.</div>'});
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+render();
+const {data:{session}}=await supabase.auth.getSession();await showSession(session);supabase.auth.onAuthStateChange((_event,newSession)=>{showSession(newSession)});
+</script>
+</body></html>
